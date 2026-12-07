@@ -1,4 +1,4 @@
-#SafeBuilding
+# SafeBuilding
 
 SafeBuilding este o aplicatie pentru gestionarea securitatii cladirilor. Functionalitatile acesteia includ organizarea si administrarea zonelor, etajelor si echipamentelor de securitate.
 
