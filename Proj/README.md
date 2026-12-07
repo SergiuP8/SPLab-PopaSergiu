@@ -12,9 +12,9 @@ Functionalitati de baza:
 
 Operatii folosite:
 
-- ADD: adaugarea unor cladiri si echipamente de securitate noi
-- VIEW: analizarea cladirilor si a echipamentelor inregistrate 
-- SUMMARY: afisarea statisticilor cladirilor si echipamentelor de securitate
+- **ADD**: adaugarea unor cladiri si echipamente de securitate noi
+- **VIEW**: analizarea cladirilor si a echipamentelor inregistrate 
+- **SUMMARY**: afisarea statisticilor cladirilor si echipamentelor de securitate
 
 Tehnologii folosite:
 
